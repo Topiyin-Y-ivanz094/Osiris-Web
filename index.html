@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osiris — Bar Restaurante · Lomas de Palomar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,450&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div>
+
+<!-- decorative winged sun disk glyph, reused as signature -->
+<template id="glyph-tpl">
+<svg viewBox="0 0 200 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="30" r="16" stroke="#C9A227" stroke-width="1.4"/>
+  <path d="M100 46 C 60 46, 30 60, 4 46 C 30 74, 60 84, 100 60 C 140 84, 170 74, 196 46 C 170 60, 140 46, 100 46 Z" stroke="#C9A227" stroke-width="1.2"/>
+  <path d="M100 46 L100 60" stroke="#C9A227" stroke-width="1.2"/>
+</svg>
+</template>
+
+<header id="site-header">
+  <div class="wrap">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="7" stroke="#E9C463" stroke-width="1.6"/><path d="M20 21c-9 0-15 3-19 6 5 5 12 8 19 3 7 5 14 2 19-3-4-3-10-6-19-6z" stroke="#E9C463" stroke-width="1.4"/></svg>
+      OSIRIS
+    </a>
+    <button class="burger" aria-label="Abrir menú">☰</button>
+    <nav class="links">
+      <a href="#historia">La casa</a>
+      <a href="#menu">Menú</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#visita">Cómo llegar</a>
+    </nav>
+    <a href="#visita" class="btn nav-cta">Reservar mesa</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-glyph" id="hero-glyph-mount"></div>
+    <div class="wrap hero-inner">
+      <div class="eyebrow">Bar Restaurante · Lomas de Palomar</div>
+      <h1>OSIRIS</h1>
+      <p class="sub">Se abren las puertas cuando cae el sol. Picadas generosas, birra bien helada y mesas largas hechas para quedarse.</p>
+      <div class="hero-meta">
+        <span><span class="stars">★★★★☆</span> 4.3 · 1.822 opiniones</span>
+        <span>$20.000–30.000 por persona</span>
+        <span><span class="dot closed" id="status-dot"></span><span id="status-text">Cerrado ahora · abre 16:30</span></span>
+      </div>
+      <div class="hero-ctas">
+        <a href="#menu" class="btn solid">Ver el menú</a>
+        <a href="#visita" class="btn">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="scroll-cue">Deslizá</div>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+
+  <!-- ================= HISTORIA / POR QUE ================= -->
+  <section id="historia" class="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">La casa</div>
+        <h2>Una mesa nunca alcanza sola</h2>
+        <p>Osiris nació como el bar de barrio que se queda abierto un rato más. Nada de porciones tímidas ni cartas que apuran: acá se viene a repartir la picada, pedir una vuelta más y dejar que la noche se estire.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4h16v6a8 8 0 01-16 0V4z"/><path d="M4 10H2a2 2 0 002 4M20 10h2a2 2 0 01-2 4"/><path d="M8 20h8M12 18v2"/></svg>
+          <div class="num">01</div>
+          <h3>Porciones para compartir</h3>
+          <p>Las mesas se llenan antes que los platos. Todo está pensado para servir de a varios, sin cálculos de más ni de menos.</p>
+        </div>
+        <div class="why-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 3h12l-1 9a5 5 0 01-10 0L6 3z"/><path d="M9 21h6M12 15v6"/></svg>
+          <div class="num">02</div>
+          <h3>Barra completa</h3>
+          <p>Cerveza bien fría, tragos clásicos y una carta que no apura a elegir. Cada mesa pide su ronda, a su ritmo.</p>
+        </div>
+        <div class="why-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-3 2.5-5 6-5s6 2 6 5M13 20c0-2.5 2-4.5 5-4.5s5 2 5 4.5"/></svg>
+          <div class="num">03</div>
+          <h3>Terreno de amigos</h3>
+          <p>Mesas largas, música que acompaña sin gritar y horas que se estiran solas cuando el grupo es grande.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOTO AMBIENTE ================= -->
+  <section class="showcase reveal">
+    <img src="assets/ambiente-bar.jpg" alt="Barra de Osiris con luces cálidas colgantes, banquetas de cuero y piso de madera en espiga">
+    <div class="showcase-text">
+      <div class="wrap">
+        <div class="kicker">La barra</div>
+        <h3>Luz baja, cuero gastado y una barra que no cierra rápido.</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Menú</div>
+        <h2>Los que siempre vuelven a la mesa</h2>
+        <p>Una selección de lo más pedido en Osiris — el resto de la carta se descubre mejor en persona, con la mesa ya servida.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="dish reveal">
+          <span class="tag">Popular</span>
+          <h3>Papas con Cheddar, Bacon y Verdeo</h3>
+          <p>Papas al plato bañadas en cheddar fundido, panceta bien crocante y verdeo fresco recién picado.</p>
+          <div class="row"><span class="price">Para compartir</span></div>
+        </div>
+
+        <div class="dish reveal">
+          <span class="tag">Popular</span>
+          <h3>Picada Caliente</h3>
+          <p>Selección de fiambres, quesos y frituras de la casa, servidas de a bandeja para el centro de la mesa.</p>
+          <div class="row"><span class="price">Para compartir</span></div>
+        </div>
+
+        <div class="dish reveal">
+          <h3>Pizza Cuatro Quesos</h3>
+          <p>Muzzarella generosa con un mix de quesos, horneada al punto justo de dorada.</p>
+          <div class="row"><span class="price">Individual / grande</span></div>
+        </div>
+
+        <div class="dish reveal">
+          <h3>Rabas</h3>
+          <p>Anillas doradas y crocantes por fuera, tiernas por dentro, con limón y alioli de la casa.</p>
+          <div class="row"><span class="price">Entrada</span></div>
+        </div>
+
+        <div class="dish reveal">
+          <h3>Milanesa</h3>
+          <p>La clásica de siempre, grande y bien cubierta. Napolitana o al plato, como la pidas.</p>
+          <div class="row"><span class="price">Plato principal</span></div>
+        </div>
+
+        <div class="dish reveal">
+          <h3>Hamburguesa Osiris</h3>
+          <p>Doble carne, cheddar fundido y panceta crocante, servida en pan de papa.</p>
+          <div class="row"><span class="price">Plato principal</span></div>
+        </div>
+
+      </div>
+      <div class="menu-foot">
+        <span class="note">$20.000–30.000 por persona · según lo informado por los comensales</span>
+        <a href="#visita" class="btn">Pedir en línea</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <div class="ticker-track" id="ticker-track-2"></div>
+  </div>
+
+  <!-- ================= AMBIENTE ================= -->
+  <section id="ambiente" class="ambiente">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Ambiente</div>
+        <h2>Así se vive Osiris</h2>
+        <p>Cuatro maneras de sentarse a la mesa, según quién te acompañe y cuánto tiempo tengas.</p>
+      </div>
+      <div class="amb-grid">
+        <div class="amb-card c1 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 3h12l-1 9a5 5 0 01-10 0L6 3z"/><path d="M9 21h6M12 15v6"/></svg>
+          <h4>La barra</h4><span>Tragos y birra helada</span>
+        </div>
+        <div class="amb-card c2 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="8" width="18" height="10" rx="1"/><path d="M3 8l3-4h12l3 4"/></svg>
+          <h4>La picada</h4><span>Para el centro de todos</span>
+        </div>
+        <div class="amb-card c3 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 20V10a8 8 0 0116 0v10"/><path d="M2 20h20"/></svg>
+          <h4>Las mesas largas</h4><span>Grupos grandes bienvenidos</span>
+        </div>
+        <div class="amb-card c4 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 12.5A8.5 8.5 0 1111.5 4a7 7 0 008.5 8.5z"/></svg>
+          <h4>Los viernes</h4><span>La noche se estira sola</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OPINIONES ================= -->
+  <section id="opiniones">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Opiniones</div>
+        <h2>Lo que dice la mesa de al lado</h2>
+      </div>
+      <div class="reviews-top">
+        <div class="score-block reveal">
+          <div class="big">4.3</div>
+          <div class="stars">★★★★☆</div>
+          <div class="count">1.822 opiniones en Google</div>
+        </div>
+        <div class="bars reveal" id="bars">
+          <div class="bar-row" data-pct="62"><span>5</span><div class="bar-track"><div class="bar-fill"></div></div><span>62%</span></div>
+          <div class="bar-row" data-pct="21"><span>4</span><div class="bar-track"><div class="bar-fill"></div></div><span>21%</span></div>
+          <div class="bar-row" data-pct="9"><span>3</span><div class="bar-track"><div class="bar-fill"></div></div><span>9%</span></div>
+          <div class="bar-row" data-pct="4"><span>2</span><div class="bar-track"><div class="bar-fill"></div></div><span>4%</span></div>
+          <div class="bar-row" data-pct="4"><span>1</span><div class="bar-track"><div class="bar-fill"></div></div><span>4%</span></div>
+        </div>
+      </div>
+      <div class="quotes">
+        <div class="quote reveal">
+          <p>Fuimos cuatro y las papas con cheddar alcanzaron de sobra — la pizza cuatro quesos también vino cargadísima de muzzarella.</p>
+          <div class="who">Alejandro T. · Local Guide</div>
+        </div>
+        <div class="quote reveal">
+          <p>Porciones bien abundantes. Un viernes con mucha gente la espera se hizo un poco larga, pero valió la pena.</p>
+          <div class="who">Sol S. · Local Guide</div>
+        </div>
+        <div class="quote reveal">
+          <p>Ideal para ir con un grupo grande de amigos — comida de sobra y precios que se sienten justos.</p>
+          <div class="who">Williams A. · Local Guide</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISITA ================= -->
+  <section id="visita" class="visit">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Cómo llegar</div>
+        <h2>Vení cuando el sol se esconde</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="reveal">
+          <div class="status-pill"><span class="dot closed"></span> Cerrado ahora · abre 16:30</div>
+          <div class="info-list">
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.5 7-11.5A7 7 0 105 9.5C5 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <div><div class="label">Dirección</div><div class="val">Blvd. San Martín 2281, B1684BJA<br>Cdad. Jardín Lomas de Palomar, Gran Buenos Aires</div></div>
+            </div>
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5c0 8.5 6.5 15 15 15l3-4-6-3-2 2c-2.5-1-4.5-3-5.5-5.5l2-2-3-6-4 3z"/></svg>
+              <div><div class="label">Teléfono</div><div class="val">011 6437-2070</div></div>
+            </div>
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              <div><div class="label">Rango de precio</div><div class="val">$20.000–30.000 por persona</div></div>
+            </div>
+          </div>
+          <div class="map-block">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.5 7-11.5A7 7 0 105 9.5C5 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span class="addr">CC46+5R · Cdad. Jardín Lomas de Palomar, Provincia de Buenos Aires</span>
+            <a href="#" class="btn">Indicaciones</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="chart-card">
+            <h4>Horarios de mayor concurrencia · Miércoles</h4>
+            <div class="chart" id="busy-chart"></div>
+            <div class="chart-labels"><span>6am</span><span>9am</span><span>12pm</span><span>3pm</span><span>6pm</span><span>9pm</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL ================= -->
+  <section class="cta-band">
+    <div class="hero-glyph" id="hero-glyph-mount-2"></div>
+    <div class="wrap" style="position:relative;">
+      <h2>La mesa te espera</h2>
+      <p>Traé al grupo, pedí de a varios y dejá que la noche haga el resto.</p>
+      <div class="hero-ctas">
+        <a href="tel:01164372070" class="btn solid">Llamar ahora</a>
+        <a href="#menu" class="btn">Ver el menú</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAPA ================= -->
+  <section class="map-final">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Mapa</div>
+        <h2>Encontranos</h2>
+        <p>Blvd. San Martín 2281, Cdad. Jardín Lomas de Palomar — a un click de indicaciones.</p>
+      </div>
+      <div class="map-frame reveal">
+        <iframe
+          src="https://www.google.com/maps?q=Blvd.+San+Mart%C3%ADn+2281,+Cdad.+Jard%C3%ADn+Lomas+de+Palomar,+Provincia+de+Buenos+Aires&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+          title="Ubicación de Osiris en Google Maps"></iframe>
+      </div>
+      <div class="map-final-foot">
+        <span>Blvd. San Martín 2281, B1684BJA · Gran Buenos Aires</span>
+        <a href="https://www.google.com/maps?q=Blvd.+San+Mart%C3%ADn+2281,+Cdad.+Jard%C3%ADn+Lomas+de+Palomar,+Provincia+de+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:16px;">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="7" stroke="#E9C463" stroke-width="1.6"/><path d="M20 21c-9 0-15 3-19 6 5 5 12 8 19 3 7 5 14 2 19-3-4-3-10-6-19-6z" stroke="#E9C463" stroke-width="1.4"/></svg>
+          OSIRIS
+        </div>
+        <p style="color:var(--muted); font-size:0.92rem; line-height:1.7; max-width:280px;">Bar restaurante en Lomas de Palomar. Picadas generosas, barra completa y mesas para quedarse.</p>
+      </div>
+      <div>
+        <h5>Recorrer</h5>
+        <ul>
+          <li><a href="#historia">La casa</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#ambiente">Ambiente</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="tel:01164372070">011 6437-2070</a></li>
+          <li><a href="#visita">Blvd. San Martín 2281</a></li>
+          <li><a href="#visita">Cómo llegar</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Osiris Bar Restaurante</span>
+      <span>Gran Buenos Aires, Argentina</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
